@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #f3f1ed;
+  background: #0b0d0e;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  scroll-behavior: smooth;
+  --paper: #0b0d0e;
+  --surface: #141719;
+  --section-surface: #101315;
+  --ink: #f4f2ee;
+  --muted: #b8b6b0;
+  --faint: #96928b;
+  --line: #2b3032;
+  --line-strong: #454b4e;
+  --accent: #ff7847;
+  --accent-bright: #ff9165;
+  --accent-soft: #2b1d18;
+  --button-ink: #111;
+  --grid-line: rgba(211, 207, 198, 0.075);
+  --ring-line: rgba(211, 207, 198, 0.22);
+  --ring-accent: rgba(255, 120, 71, 0.55);
+  --panel-glass: rgba(20, 23, 24, 0.94);
+  --project-art: #15191b;
+  --contact-surface: #141719;
+  --contact-glow: rgba(255, 120, 71, 0.06);
+  --surface-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+  --mono: 'DM Mono', Consolas, monospace;
+  --heading: 'Manrope', 'Segoe UI', sans-serif;
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  color: #1b1b1a;
+  background: #f5f3ef;
+  --paper: #f5f3ef;
+  --surface: #fffefa;
+  --section-surface: #eeece7;
+  --ink: #1b1b1a;
+  --muted: #575752;
+  --faint: #77736c;
+  --line: #d9d5ce;
+  --line-strong: #bcb7af;
+  --accent: #b94723;
+  --accent-bright: #a33a19;
+  --accent-soft: #f5e6df;
+  --button-ink: #fffefa;
+  --grid-line: rgba(65, 60, 53, 0.09);
+  --ring-line: rgba(65, 60, 53, 0.2);
+  --ring-accent: rgba(185, 71, 35, 0.48);
+  --panel-glass: rgba(255, 254, 250, 0.93);
+  --project-art: #e8e4dc;
+  --contact-surface: #eeece7;
+  --contact-glow: rgba(185, 71, 35, 0.1);
+  --surface-shadow: 0 10px 28px rgba(36, 31, 24, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-padding-top: 88px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  transition: background-color 240ms ease, color 240ms ease;
+}
+
+body,
+button,
+a {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  color: inherit;
+}
+
+::selection {
+  color: #111;
+  background: var(--accent-bright);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+  html {
+    scroll-padding-top: 74px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
